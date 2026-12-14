@@ -81,7 +81,7 @@ const DATA = {
         { name: "Bahasa pemrograman", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
         { name: "Perangkat", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
         { name: "Soft skill", list: ["Analytical thinking", "Problem solving", "Team coordination"] },
-        { name: "Bahasa", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] }
+        { name: "Bahasa", list: ["Bahasa Indonesia (native)", "English (intermediate)", "Nederlands (beginner)"] }
       ]
     },
     {
