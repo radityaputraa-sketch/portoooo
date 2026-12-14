@@ -6,7 +6,7 @@ const DATA = {
   name: "Thufail Bima Putra Raditya",
   tagline: "Teknik Komputer, Universitas Diponegoro | IoT & Hardware Engineering",
   summary:
-    "Mahasiswa aktif semester 6 dengan IPK 3,60. Tertarik pada sistem tertanam: ESP32, Raspberry Pi, dan Arduino. Programmer alat deteksi kerusakan mesin rotasi di Program Kreativitas Mahasiswa.",
+    "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) as well as web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
   location: "Purwodadi, Jawa Tengah",
   links: [
     { label: "Email", href: "mailto:radityathufail@gmail.com" },
