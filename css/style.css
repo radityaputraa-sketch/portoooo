@@ -91,6 +91,16 @@ h1{
 .entry li::marker,.plain li::marker{color:var(--copper)}
 .wide .entry{grid-template-columns:1fr}
 
+/* galeri sertifikat */
+.certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:1.4rem;margin-bottom:1.4rem}
+.cert{border:2px solid var(--silk);background:var(--mask-d);box-shadow:5px 5px 0 var(--mask-d)}
+.cert a{display:block;border-bottom:2px solid var(--copper)}
+.cert img{display:block;width:100%;height:auto;background:#fff}
+.cert a:hover img{opacity:.92}
+.cert figcaption{display:flex;flex-direction:column;gap:.2rem;padding:.7rem .9rem .8rem}
+.cert strong{font:700 1.2rem/1.15 var(--head);color:var(--copper)}
+.cert span{font-size:.74rem;color:var(--silk-dim)}
+
 /* pad tag = pad solder */
 .pads{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;padding:0;margin-top:.6rem}
 .pads li{

@@ -86,8 +86,24 @@ const DATA = {
     },
     {
       ref: "J3", title: "Sertifikat dan capaian",
+      certs: [
+        {
+          title: "Peraih Pendanaan PKM-KC 2026",
+          meta: "Kemdiktisaintek | No. 4227/DST/B2/AL.01.03/2026 | 11 November 2026",
+          img: "assets/sertifikat/pkm-kc-pendanaan-2026.jpg",
+          pdf: "assets/sertifikat/pkm-kc-pendanaan-2026.pdf",
+          alt: "Sertifikat peraih pendanaan PKM-KC 2026 untuk Perangkat Diagnostik Cerdas Multi-Sensor"
+        },
+        {
+          title: "Peserta PIMNAS ke-39 (PKM-KC3)",
+          meta: "Universitas Diponegoro, 2 - 7 November 2026 | No. 4228/DST/B2/AL.01.03/2026",
+          img: "assets/sertifikat/pimnas-39-2026.jpg",
+          pdf: "assets/sertifikat/pimnas-39-2026.pdf",
+          alt: "Sertifikat peserta PIMNAS ke-39 tahun 2026 bidang PKM-KC kelas PKM-KC3"
+        }
+      ],
       list: [
-        "Pendanaan PKM-KC dan Finalis PIMNAS ke-39 (Kemdiktisaintek)",
+        "Pendanaan PKM-KC dan Peserta PIMNAS ke-39 (Kemdiktisaintek)",
         "Samsung Innovation Campus Batch 7",
         "iFEST Capture The Flag",
         "Data Science Certificate (Cognitive Class)"

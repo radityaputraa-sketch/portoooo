@@ -44,6 +44,19 @@
       });
       c.append(dl);
     }
+    if(s.certs){
+      const g=el('div','certs');
+      s.certs.forEach(k=>{
+        const f=el('figure','cert');
+        const a=el('a');a.href=k.pdf;a.target='_blank';a.rel='noopener noreferrer';
+        a.setAttribute('aria-label','Buka PDF: '+k.title);
+        const im=el('img');im.src=k.img;im.alt=k.alt||k.title;im.loading='lazy';im.width=1754;im.height=1241;
+        a.append(im);f.append(a);
+        const cap=el('figcaption');cap.append(el('strong',null,k.title),el('span',null,k.meta));
+        f.append(cap);g.append(f);
+      });
+      c.append(g);
+    }
     if(s.list){const u=el('ul','plain');s.list.forEach(t=>u.append(el('li',null,t)));c.append(u);}
     secs.append(c);
   });
