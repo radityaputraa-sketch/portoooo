@@ -71,7 +71,7 @@ const DATA = {
         title: "Universitas Diponegoro",
         meta: "2024 - sekarang",
         showGpa: true,   // tampilkan bar meteran IPK (angkanya dari "gpa" di atas)
-        points: ["S1 Teknik Komputer, semester 6"]
+        points: ["Teknik Komputer (Semester 6)"]
       }]
     },
     {
