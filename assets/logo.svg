@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Logo TBPR: huruf T dengan jalur sirkuit">
+  <rect x="2" y="2" width="96" height="96" rx="14" fill="#0e3b2c" stroke="#d9a441" stroke-width="3"/>
+  <g fill="none" stroke="#d9a441" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 31.5H20L14 37.5V50"/>
+    <path d="M72 31.5H80L86 37.5V50"/>
+    <path d="M40 26V17"/>
+    <path d="M60 26V17"/>
+    <path d="M50 74V80L42 88H35"/>
+    <path d="M50 80L58 88H65"/>
+  </g>
+  <g fill="#0e3b2c" stroke="#d9a441" stroke-width="2.5">
+    <circle cx="14" cy="54" r="3.4"/>
+    <circle cx="86" cy="54" r="3.4"/>
+    <circle cx="40" cy="13.5" r="3.4"/>
+    <circle cx="60" cy="13.5" r="3.4"/>
+    <circle cx="31.5" cy="88" r="3.4"/>
+    <circle cx="68.5" cy="88" r="3.4"/>
+  </g>
+  <g fill="#eef2e6">
+    <rect x="28" y="26" width="44" height="11"/>
+    <rect x="44.5" y="26" width="11" height="48"/>
+  </g>
+</svg>

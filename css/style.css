@@ -24,7 +24,8 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--silk);outline-offse
   position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:1rem;
   padding:.6rem clamp(1rem,4vw,3rem);background:var(--mask-d);border-bottom:3px solid var(--copper);
 }
-.brand{font:800 1.3rem/1 var(--head);letter-spacing:.04em}
+.brand{display:flex;align-items:center;gap:.6rem;color:var(--silk);text-decoration:none;font:800 1.3rem/1 var(--head);letter-spacing:.04em}
+.brand img{display:block}
 #nav{display:flex;gap:.35rem;overflow-x:auto}
 #nav a{
   text-decoration:none;color:var(--silk);font-size:.8rem;padding:.2rem .55rem;
@@ -107,7 +108,7 @@ h1{
 @media(max-width:520px){.contacts{grid-template-columns:1fr}.contacts dt{border:0;padding-bottom:0}}
 @media(max-width:860px){
   .hero{grid-template-columns:1fr}
-  .brand{display:none}
+  .brand span{display:none}
   .board{margin:1rem .6rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

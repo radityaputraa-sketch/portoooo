@@ -4,7 +4,6 @@
   const D=DATA;
 
   // ---- teks dasar
-  $('#brand').textContent='TBPR.dev';
   $('#name').textContent=D.name;
   $('#tagline').textContent=D.tagline;
   $('#summary').textContent=D.summary;
