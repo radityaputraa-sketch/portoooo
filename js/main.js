@@ -2,11 +2,17 @@
   const $=(s)=>document.querySelector(s);
   const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e;};
   const D=DATA;
+  const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---- teks dasar
   $('#name').textContent=D.name;
   $('#tagline').textContent=D.tagline;
-  $('#summary').textContent=D.summary;
+  // ---- IPK: satu sumber (D.gpa), dipakai teks ringkasan dan bar meteran
+  const GPA_MAX=4;
+  const gpaOk=typeof D.gpa==='number'&&isFinite(D.gpa);
+  const gpa=gpaOk?Math.min(GPA_MAX,Math.max(0,D.gpa)):null;
+  const fmt=(n)=>n.toFixed(2).replace('.',',');
+  $('#summary').textContent=D.summary.replace(/\{ipk\}/g,gpa!==null?fmt(gpa):'-');
   $('#foot').textContent='© '+new Date().getFullYear()+' '+D.name+' | '+D.location;
   D.links.forEach(l=>{
     const a=el('a',null,l.label);a.href=l.href;
@@ -26,6 +32,28 @@
       const e=el('article','entry');
       e.append(el('h3',null,it.title));
       if(it.meta)e.append(el('p','meta',it.meta));
+      if(it.showGpa&&gpa!==null){
+        const m=el('div','gpa');
+        m.setAttribute('role','meter');m.setAttribute('aria-label','IPK');
+        m.setAttribute('aria-valuemin','0');m.setAttribute('aria-valuemax',String(GPA_MAX));
+        m.setAttribute('aria-valuenow',String(gpa));
+        m.setAttribute('aria-valuetext','IPK '+fmt(gpa)+' dari '+fmt(GPA_MAX));
+        const num=el('div','gpa-num');num.append(el('strong',null,fmt(gpa)),el('span',null,'IPK / '+fmt(GPA_MAX)));
+        const sc=el('div','gpa-scale'),tr=el('div','gpa-track'),fill=el('div','gpa-fill');
+        tr.append(fill);
+        for(let k=1;k<GPA_MAX;k++){const d=el('i');d.style.left=(k/GPA_MAX*100)+'%';tr.append(d);}
+        const tk=el('ol','gpa-ticks');
+        for(let k=0;k<=GPA_MAX;k++){const li=el('li',null,String(k));li.style.left=(k/GPA_MAX*100)+'%';tk.append(li);}
+        sc.append(tr,tk);m.append(num,sc);e.append(m);
+        const target=(gpa/GPA_MAX*100)+'%';
+        if(reduceMotion||!('IntersectionObserver' in window)){fill.style.width=target;}
+        else{
+          const io=new IntersectionObserver((en)=>{
+            if(en[0].isIntersecting){fill.style.width=target;io.disconnect();}
+          },{threshold:.4});
+          io.observe(m);
+        }
+      }
       if(it.points){const u=el('ul');it.points.forEach(p=>u.append(el('li',null,p)));e.append(u);}
       if(it.tags){const u=el('ul','pads');it.tags.forEach(t=>u.append(el('li',null,t)));e.append(u);}
       c.append(e);

@@ -5,8 +5,14 @@
 const DATA = {
   name: "Thufail Bima Putra Raditya",
   tagline: "Teknik Komputer, Universitas Diponegoro | IoT & Hardware Engineering",
+
+  // >>> UBAH IPK DI SINI SAJA (skala 0 - 4, pakai titik, mis. 3.72) <<<
+  // Bar meteran di bagian Pendidikan dan angka di ringkasan hero ikut berubah otomatis.
+  gpa: 3.60,
+
+  // Tulis {ipk} di mana pun kamu mau angka IPK muncul otomatis di teks ini.
   summary:
-    "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) as well as web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
+    "Mahasiswa aktif semester 6 dengan IPK {ipk}. Tertarik pada sistem tertanam: ESP32, Raspberry Pi, dan Arduino. Programmer alat deteksi kerusakan mesin rotasi di Program Kreativitas Mahasiswa.",
   location: "Purwodadi, Jawa Tengah",
   links: [
     { label: "Email", href: "mailto:radityathufail@gmail.com" },
@@ -31,7 +37,7 @@ const DATA = {
       items: [
         {
           title: "Smart Small-Scale Rotating Machinery Diagnostic Device",
-          meta: "PIMNAS 39 | Januari - November 2026",
+          meta: "PIMNAS 39 | 2024 - sekarang",
           tags: ["C", "C++", "Autodesk Fusion 360", "FFT", "Edge computing"],
           points: [
             "Mengembangkan perangkat diagnostik dini kerusakan mesin rotasi berbasis multi-sensor (suara, arus, suhu) dengan FFT dan edge computing. Proyek PKM-KC yang didanai.",
@@ -64,7 +70,8 @@ const DATA = {
       items: [{
         title: "Universitas Diponegoro",
         meta: "2024 - sekarang",
-        points: ["S1 Teknik Komputer, semester 6", "IPK 3,60 / 4,00"]
+        showGpa: true,   // tampilkan bar meteran IPK (angkanya dari "gpa" di atas)
+        points: ["S1 Teknik Komputer, semester 6"]
       }]
     },
     {
@@ -81,7 +88,7 @@ const DATA = {
         { name: "Bahasa pemrograman", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
         { name: "Perangkat", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
         { name: "Soft skill", list: ["Analytical thinking", "Problem solving", "Team coordination"] },
-        { name: "Bahasa", list: ["Bahasa Indonesia (native)", "English (intermediate)", "Nederlands (beginner)"] }
+        { name: "Bahasa", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] }
       ]
     },
     {
@@ -103,6 +110,7 @@ const DATA = {
         }
       ],
       list: [
+        "Pendanaan PKM-KC dan Peserta PIMNAS ke-39 (Kemdiktisaintek)",
         "Samsung Innovation Campus Batch 7",
         "iFEST Capture The Flag",
         "Data Science Certificate (Cognitive Class)"

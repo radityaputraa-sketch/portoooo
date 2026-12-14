@@ -145,3 +145,21 @@ html.cur-on .cur{opacity:1}
 .cur-read.lock{color:var(--mask-d);background:var(--copper)}
 html.cur-down .cur-cross{scale:.65}
 .cur-cross{transition:opacity .15s,scale .08s}
+
+/* meteran IPK skala 0 - 4 */
+.gpa{display:flex;align-items:center;gap:1.4rem;margin:.9rem 0 .5rem;max-width:640px}
+.gpa-num{display:flex;flex-direction:column;align-items:flex-start;min-width:5.4rem}
+.gpa-num strong{font:800 2.9rem/1 var(--head);color:var(--copper);letter-spacing:.02em}
+.gpa-num span{margin-top:.25rem;font-size:.7rem;color:var(--silk-dim)}
+.gpa-scale{flex:1;min-width:0}
+.gpa-track{position:relative;height:24px;border:2px solid var(--silk);background:var(--mask-d);overflow:hidden}
+.gpa-fill{position:absolute;left:0;top:0;bottom:0;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1);
+  background:repeating-linear-gradient(90deg,var(--copper) 0 6px,var(--copper-d) 6px 8px);
+  border-right:3px solid var(--sig);box-shadow:0 0 10px rgba(125,255,178,.35)}
+.gpa-track i{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:var(--silk);z-index:2}
+.gpa-ticks{position:relative;height:1.1rem;margin:.3rem 0 0;padding:0;list-style:none;font-size:.7rem;color:var(--silk-dim)}
+.gpa-ticks li{position:absolute;top:0;margin:0;transform:translateX(-50%)}
+.gpa-ticks li:first-child{transform:none}
+.gpa-ticks li:last-child{transform:translateX(-100%)}
+@media(max-width:560px){.gpa{flex-direction:column;align-items:stretch;gap:.6rem}}
+@media(prefers-reduced-motion:reduce){.gpa-fill{transition:none}}
