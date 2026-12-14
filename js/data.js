@@ -12,7 +12,7 @@ const DATA = {
 
   // Tulis {ipk} di mana pun kamu mau angka IPK muncul otomatis di teks ini.
   summary:
-    "Mahasiswa aktif semester 6 dengan IPK {ipk}. Tertarik pada sistem tertanam: ESP32, Raspberry Pi, dan Arduino. Programmer alat deteksi kerusakan mesin rotasi di Program Kreativitas Mahasiswa.",
+    "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) and web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
   location: "Purwodadi, Jawa Tengah",
   links: [
     { label: "Email", href: "mailto:radityathufail@gmail.com" },
