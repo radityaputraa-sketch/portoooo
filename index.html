@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thufail Bima Putra Raditya | Teknik Komputer, IoT & Hardware</title>
+<meta name="description" content="Portofolio Thufail Bima Putra Raditya, mahasiswa Teknik Komputer Universitas Diponegoro. Sistem tertanam, IoT, dan pemrosesan sinyal.">
+<meta property="og:title" content="Thufail Bima Putra Raditya">
+<meta property="og:description" content="Sistem tertanam, IoT, dan pemrosesan sinyal.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e3b2c'/%3E%3Cpath d='M4 16h8l3-8 4 16 3-8h6' stroke='%23d9a441' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten</a>
+<header class="rail">
+  <span class="brand" id="brand"></span>
+  <nav aria-label="Navigasi utama" id="nav"></nav>
+</header>
+
+<main id="main" class="board">
+  <section class="hero" aria-labelledby="name">
+    <div class="id">
+      <p class="silk" id="tagline"></p>
+      <h1 id="name"></h1>
+      <p class="lead" id="summary"></p>
+      <div class="links" id="links"></div>
+    </div>
+    <figure class="scope" aria-label="Simulasi osiloskop dan spektrum FFT">
+      <div class="scope-bar">
+        <div class="tabs" role="group" aria-label="Pilih kanal sensor" id="channels"></div>
+        <span class="readout" id="readout"></span>
+      </div>
+      <canvas id="scope" width="640" height="400"></canvas>
+      <figcaption>Simulasi akuisisi sinyal dan FFT, mengikuti proyek diagnostik mesin rotasi.</figcaption>
+    </figure>
+  </section>
+
+  <div id="sections"></div>
+</main>
+
+<footer class="rail foot"><span id="foot"></span></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

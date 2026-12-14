@@ -1,0 +1,109 @@
+/* ============================================================
+   EDIT FILE INI SAJA untuk menambah/ubah isi portofolio.
+   Tambah item baru = tambah objek baru di array yang sesuai.
+   ============================================================ */
+const DATA = {
+  name: "Thufail Bima Putra Raditya",
+  tagline: "Teknik Komputer, Universitas Diponegoro | IoT & Hardware Engineering",
+  summary:
+    "Mahasiswa aktif semester 6 dengan IPK 3,60. Tertarik pada sistem tertanam: ESP32, Raspberry Pi, dan Arduino. Programmer alat deteksi kerusakan mesin rotasi di Program Kreativitas Mahasiswa.",
+  location: "Purwodadi, Jawa Tengah",
+  links: [
+    { label: "Email", href: "mailto:radityathufail@gmail.com" },
+    { label: "GitHub", href: "https://github.com/radityaputraa-sketch" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/thufail-bima-putra-raditya-5235b02a4" },
+    { label: "Instagram", href: "https://instagram.com/thufailbima" },
+    { label: "WhatsApp", href: "https://wa.me/6285329026710" }
+    // { label: "CV (PDF)", href: "/cv.pdf" }  <- taruh file cv.pdf di folder utama, lalu aktifkan baris ini
+  ],
+
+  // Kanal untuk simulasi osiloskop di hero (freq = Hz relatif, amp = 0..1)
+  channels: [
+    { name: "Suara", comps: [{ f: 4, a: 0.9 }, { f: 9, a: 0.5 }, { f: 17, a: 0.3 }] },
+    { name: "Arus",  comps: [{ f: 5, a: 1.0 }, { f: 15, a: 0.25 }] },
+    { name: "Suhu",  comps: [{ f: 1, a: 1.0 }, { f: 2, a: 0.2 }] }
+  ],
+
+  // ref = kode komponen di papan (silkscreen). Urutan tampil sesuai urutan array.
+  sections: [
+    {
+      ref: "U1", title: "Proyek teknis", layout: "wide",
+      items: [
+        {
+          title: "Smart Small-Scale Rotating Machinery Diagnostic Device",
+          meta: "PIMNAS 39 | 2024 - sekarang",
+          tags: ["C", "C++", "Autodesk Fusion 360", "FFT", "Edge computing"],
+          points: [
+            "Mengembangkan perangkat diagnostik dini kerusakan mesin rotasi berbasis multi-sensor (suara, arus, suhu) dengan FFT dan edge computing. Proyek PKM-KC yang didanai.",
+            "Mengimplementasikan akuisisi data dan pengolahan sinyal dari sensor getaran dan suara untuk analisis kondisi mesin secara real-time."
+          ]
+        },
+        {
+          title: "IoT-Based Temperature Monitoring and Smart Device Control System",
+          meta: "ESP8266, DHT11, Arduino IDE",
+          tags: ["ESP8266", "DHT11", "MQTT", "Arduino IDE"],
+          points: [
+            "Merancang sistem IoT untuk monitoring suhu dan kontrol perangkat berbasis ESP8266 dan sensor DHT11 dengan komunikasi real-time.",
+            "Mengimplementasikan MQTT (publish dan subscribe) untuk komunikasi dua arah antara perangkat dan klien (smartphone, web), termasuk pengiriman data sensor dan kontrol LED."
+          ]
+        },
+        {
+          title: "Digdaya Book: Web-Based Content Migration & Management System",
+          meta: "Laravel, React.js, MySQL",
+          tags: ["Laravel", "React.js", "MySQL"],
+          points: [
+            "Membangun sistem migrasi konten otomatis dari Blogger ke aplikasi web custom, menangani 500+ artikel, halaman, dan komentar ke database relasional.",
+            "Mengimplementasikan arsitektur full-stack dengan autentikasi admin, CRUD, dan pelestarian URL lama untuk kontinuitas SEO.",
+            "Melakukan debugging, pengujian fungsional, dan deployment ke production."
+          ]
+        }
+      ]
+    },
+    {
+      ref: "J1", title: "Pendidikan",
+      items: [{
+        title: "Universitas Diponegoro",
+        meta: "2024 - sekarang",
+        points: ["S1 Teknik Komputer, semester 6", "IPK 3,60 / 4,00"]
+      }]
+    },
+    {
+      ref: "J2", title: "Organisasi dan perlombaan",
+      items: [{
+        title: "Koordinator Lapangan, Engineering Moslem Fair",
+        meta: "Izzati Fakultas Teknik Undip | September 2025",
+        points: ["Memandu peserta lomba menuju lokasi perlombaan sesuai bidang masing-masing."]
+      }]
+    },
+    {
+      ref: "U2", title: "Keahlian",
+      groups: [
+        { name: "Bahasa pemrograman", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
+        { name: "Perangkat", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
+        { name: "Soft skill", list: ["Analytical thinking", "Problem solving", "Team coordination"] },
+        { name: "Bahasa", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] }
+      ]
+    },
+    {
+      ref: "J3", title: "Sertifikat dan capaian",
+      list: [
+        "Pendanaan PKM-KC dan Finalis PIMNAS ke-39 (Kemdiktisaintek)",
+        "Samsung Innovation Campus Batch 7",
+        "iFEST Capture The Flag",
+        "Data Science Certificate (Cognitive Class)"
+      ]
+    }
+    ,{
+      ref: "P1", title: "Kontak",
+      contacts: [
+        { label: "Telepon / WhatsApp", value: "0853-2902-6710", href: "https://wa.me/6285329026710" },
+        { label: "Email", value: "radityathufail@gmail.com", href: "mailto:radityathufail@gmail.com" },
+        { label: "Instagram", value: "@thufailbima", href: "https://instagram.com/thufailbima" },
+        { label: "LinkedIn", value: "thufail-bima-putra-raditya", href: "https://www.linkedin.com/in/thufail-bima-putra-raditya-5235b02a4" },
+        { label: "GitHub", value: "radityaputraa-sketch", href: "https://github.com/radityaputraa-sketch" }
+      ]
+    }
+    // Pengalaman magang masih kosong di CV. Tambah blok ini kalau sudah ada:
+    // { ref: "U3", title: "Pengalaman magang", items: [{ title: "Posisi, Perusahaan", meta: "Periode", points: ["..."] }] }
+  ]
+};
