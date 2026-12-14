@@ -103,7 +103,6 @@ const DATA = {
         }
       ],
       list: [
-        "Pendanaan PKM-KC dan Peserta PIMNAS ke-39 (Kemdiktisaintek)",
         "Samsung Innovation Campus Batch 7",
         "iFEST Capture The Flag",
         "Data Science Certificate (Cognitive Class)"
