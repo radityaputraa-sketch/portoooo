@@ -24,7 +24,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--silk);outline-offse
   position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;gap:1rem;
   padding:.6rem clamp(1rem,4vw,3rem);background:var(--mask-d);border-bottom:3px solid var(--copper);
 }
-.brand{display:flex;align-items:center;gap:.6rem;color:var(--silk);text-decoration:none;font:800 1.3rem/1 var(--head);letter-spacing:.04em}
+.brand{display:flex;align-items:center;gap:.6rem;flex-shrink:0;color:var(--silk);text-decoration:none;font:800 1.3rem/1 var(--head);letter-spacing:.04em}
 .brand img{display:block}
 #nav{display:flex;gap:.35rem;overflow-x:auto}
 #nav a{
@@ -116,9 +116,32 @@ h1{
 .contacts dd{padding:.5rem 0;border-bottom:1px dashed var(--silk-dim);overflow-wrap:anywhere}
 .contacts a{font-weight:500}
 @media(max-width:520px){.contacts{grid-template-columns:1fr}.contacts dt{border:0;padding-bottom:0}}
+@media(max-width:1180px){.brand span{display:none}}
 @media(max-width:860px){
   .hero{grid-template-columns:1fr}
   .brand span{display:none}
   .board{margin:1rem .6rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* kursor probe osiloskop (hanya perangkat dengan mouse) */
+html.has-cursor,html.has-cursor *{cursor:none!important}
+.cur{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;opacity:0;transition:opacity .15s}
+html.cur-on .cur{opacity:1}
+.cur-cross{width:26px;height:26px;margin:-13px 0 0 -13px;
+  filter:drop-shadow(1px 0 0 var(--mask-d)) drop-shadow(-1px 0 0 var(--mask-d)) drop-shadow(0 1px 0 var(--mask-d)) drop-shadow(0 -1px 0 var(--mask-d))}
+.cur-cross line{stroke:var(--copper);stroke-width:1.6;stroke-linecap:square}
+.cur-cross circle{fill:var(--sig)}
+.cur-frame{transform-origin:0 0}
+.cur-frame i{position:absolute;width:9px;height:9px;border:2px solid var(--sig);
+  filter:drop-shadow(1px 1px 0 var(--mask-d))}
+.cur-frame i:nth-child(1){left:0;top:0;border-right:0;border-bottom:0}
+.cur-frame i:nth-child(2){right:0;top:0;border-left:0;border-bottom:0}
+.cur-frame i:nth-child(3){left:0;bottom:0;border-right:0;border-top:0}
+.cur-frame i:nth-child(4){right:0;bottom:0;border-left:0;border-top:0}
+.cur-frame.lock i{border-color:var(--copper)}
+.cur-read{font:500 10px/1 var(--mono);letter-spacing:.04em;color:var(--sig);background:var(--mask-d);
+  border:1px solid var(--copper);padding:3px 5px;white-space:nowrap}
+.cur-read.lock{color:var(--mask-d);background:var(--copper)}
+html.cur-down .cur-cross{scale:.65}
+.cur-cross{transition:opacity .15s,scale .08s}
