@@ -76,7 +76,6 @@ const DATA = {
         title: "Secretary, Digital Creative Class",
         meta: "Computer Engineering External Independent Activity | April - May 2025",
         points: ["Manage committee documentation (letters, rundowns, proposals) in a systematic and organized manner.", "Responsible for managing the administration and documentation following the Digital Creative Class (80 participants) in a structured and well-documented manner."]
-      ]
     }
   ]
 },
