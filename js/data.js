@@ -27,8 +27,8 @@ const DATA = {
       items: [
         {
           title: "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software Engineer)",
-          meta: "C, C++, Autodesk Fusion 360, Arduino IDE, Edge Impulse | Januari - November 2026",
-          tags: ["C", "C++", "Autodesk Fusion 360", "FFT", "Edge computing"],
+          meta: "January - November 2026",
+          tags: ["VSCode", "C", "C++", "Autodesk Fusion 360", "Arduino IDE", "Edge Impulse"],
           points: [
             "Developing an early diagnostic tool for rotating machinery faults based on multi-sensor data (sound, current, temperature) using FFT and edge computing.",
             "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis."
@@ -36,8 +36,8 @@ const DATA = {
         },
         {
           title: "IoT-Based Temperature Monitoring and Smart Device Control System",
-          meta: "ESP8266, DHT11, Arduino IDE",
-          tags: ["ESP8266", "DHT11", "MQTT", "Arduino IDE"],
+          meta: "May 2026",
+          tags: ["ESP8266", "DHT11", "MQTT", "Arduino IDE", "Wokwi"],
           points: [
             "Designing an IoT system for temperature monitoring and device control, based on the ESP8266 and DHT11 sensor, featuring real-time communication.",
             "Implementing MQTT (publish and subscribe) for two-way communication between devices and clients (smartphones, web), including the transmission of sensor data and LED control."
@@ -45,8 +45,8 @@ const DATA = {
         },
         {
           title: "Digdaya Book: Web-Based Content Migration & Management System",
-          meta: "Laravel, React.js, MySQL",
-          tags: ["Laravel", "React.js", "MySQL"],
+          meta: "July - August 2026",
+          tags: ["Laravel", "React.js", "MySQL", "Tailwind CSS", "Vite", "JavaScript", "Tiptap"],
           points: [
             "Built an automated content migration system from Blogger to a custom web application, handling 500+ articles, pages, and comments into a relational database.",
             "Implementing a full-stack architecture with admin authentication, CRUD functionality, and the preservation of legacy URLs to ensure SEO continuity.",
@@ -78,7 +78,7 @@ const DATA = {
         { name: "Programming Language", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
         { name: "Language", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] },
         { name: "Software", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
-        { name: "Soft Skill", list: ["Analytical thinking", "Problem solving", "Team coordination"] },
+        { name: "Soft Skill", list: ["Analytical thinking", "Problem solving", "Team coordination", "Proposal Writing"] },
       ]
     },
     {
