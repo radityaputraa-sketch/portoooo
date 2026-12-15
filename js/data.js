@@ -1,16 +1,9 @@
-/* ============================================================
-   EDIT FILE INI SAJA untuk menambah/ubah isi portofolio.
-   Tambah item baru = tambah objek baru di array yang sesuai.
-   ============================================================ */
 const DATA = {
   name: "Thufail Bima Putra Raditya",
   tagline: "Teknik Komputer, Universitas Diponegoro | IoT & Hardware Engineering",
 
-  // >>> UBAH IPK DI SINI SAJA (skala 0 - 4, pakai titik, mis. 3.72) <<<
-  // Bar meteran di bagian Pendidikan dan angka di ringkasan hero ikut berubah otomatis.
   gpa: 3.60,
 
-  // Tulis {ipk} di mana pun kamu mau angka IPK muncul otomatis di teks ini.
   summary:
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) and web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
   location: "Purwodadi, Jawa Tengah",
@@ -20,17 +13,14 @@ const DATA = {
     { label: "LinkedIn", href: "https://www.linkedin.com/in/thufail-bima-putra-raditya-5235b02a4" },
     { label: "Instagram", href: "https://instagram.com/thufailbima" },
     { label: "WhatsApp", href: "https://wa.me/6285329026710" }
-    // { label: "CV (PDF)", href: "/cv.pdf" }  <- taruh file cv.pdf di folder utama, lalu aktifkan baris ini
   ],
 
-  // Kanal untuk simulasi osiloskop di hero (freq = Hz relatif, amp = 0..1)
   channels: [
     { name: "Suara", comps: [{ f: 4, a: 0.9 }, { f: 9, a: 0.5 }, { f: 17, a: 0.3 }] },
     { name: "Arus",  comps: [{ f: 5, a: 1.0 }, { f: 15, a: 0.25 }] },
     { name: "Suhu",  comps: [{ f: 1, a: 1.0 }, { f: 2, a: 0.2 }] }
   ],
 
-  // ref = kode komponen di papan (silkscreen). Urutan tampil sesuai urutan array.
   sections: [
     {
       ref: "U1", title: "Proyek teknis", layout: "wide",
@@ -70,7 +60,7 @@ const DATA = {
       items: [{
         title: "Universitas Diponegoro",
         meta: "2024 - sekarang",
-        showGpa: true,   // tampilkan bar meteran IPK (angkanya dari "gpa" di atas)
+        showGpa: true,   
         points: ["Teknik Komputer (Semester 6)"]
       }]
     },
@@ -102,7 +92,7 @@ const DATA = {
           alt: "Sertifikat peraih pendanaan PKM-KC 2026 untuk Perangkat Diagnostik Cerdas Multi-Sensor"
         },
         {
-          title: "Peserta PIMNAS ke-39 (PKM-KC3)",
+          title: "Finalis PIMNAS ke-39 (Kelas PKM-KC3)",
           meta: "Universitas Diponegoro, 2 - 7 November 2026 | No. 4228/DST/B2/AL.01.03/2026",
           img: "assets/sertifikat/pimnas-39-2026.jpg",
           pdf: "assets/sertifikat/pimnas-39-2026.pdf",
@@ -110,7 +100,6 @@ const DATA = {
         }
       ],
       list: [
-        "Pendanaan PKM-KC dan Peserta PIMNAS ke-39 (Kemdiktisaintek)",
         "Samsung Innovation Campus Batch 7",
         "iFEST Capture The Flag",
         "Data Science Certificate (Cognitive Class)"
@@ -126,7 +115,5 @@ const DATA = {
         { label: "GitHub", value: "radityaputraa-sketch", href: "https://github.com/radityaputraa-sketch" }
       ]
     }
-    // Pengalaman magang masih kosong di CV. Tambah blok ini kalau sudah ada:
-    // { ref: "U3", title: "Pengalaman magang", items: [{ title: "Posisi, Perusahaan", meta: "Periode", points: ["..."] }] }
   ]
 };
