@@ -1,11 +1,9 @@
 (function(){
-  // Hanya untuk perangkat dengan mouse. Layar sentuh tetap pakai kursor bawaan.
   if(!matchMedia('(hover: hover) and (pointer: fine)').matches)return;
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   const root=document.documentElement;
   const NS='http://www.w3.org/2000/svg';
 
-  // crosshair presisi (mengikuti pointer tanpa jeda)
   const cross=document.createElementNS(NS,'svg');
   cross.setAttribute('viewBox','0 0 26 26');cross.setAttribute('class','cur cur-cross');cross.setAttribute('aria-hidden','true');
   [[13,1,13,9],[13,17,13,25],[1,13,9,13],[17,13,25,13]].forEach(a=>{
@@ -15,11 +13,9 @@
   const dot=document.createElementNS(NS,'circle');
   dot.setAttribute('cx',13);dot.setAttribute('cy',13);dot.setAttribute('r',1.6);cross.append(dot);
 
-  // bingkai bracket seperti test-point; mengunci ke elemen interaktif
   const frame=document.createElement('div');frame.className='cur cur-frame';frame.setAttribute('aria-hidden','true');
   for(let i=0;i<4;i++)frame.append(document.createElement('i'));
 
-  // readout koordinat ala cursor measurement osiloskop
   const read=document.createElement('div');read.className='cur cur-read';read.setAttribute('aria-hidden','true');
 
   document.body.append(frame,cross,read);
@@ -27,7 +23,7 @@
 
   const SIZE=34,LOCKABLE='a,button,[role="button"]';
   let mx=-100,my=-100,locked=null;
-  let cx=mx,cy=my,cw=SIZE,ch=SIZE;       // posisi/ukuran bingkai saat ini
+  let cx=mx,cy=my,cw=SIZE,ch=SIZE;
   const pad=(n,l=4)=>String(Math.max(0,Math.round(n))).padStart(l,'0');
 
   function target(){
