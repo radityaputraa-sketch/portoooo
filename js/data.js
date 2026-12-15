@@ -117,7 +117,7 @@ const DATA = {
           meta: "Yogyakarta, 24 Mei 2025 | No. 607.78/SF-FTI/2025",
           img: "assets/sertifikat/sertifikatctf.jpg",
           pdf: "assets/sertifikat/sertifikatctf.pdf",
-          alt" "Sertifikat Peserta Lomba CTF iFEST 2025"
+          alt: "Sertifikat Peserta Lomba CTF iFEST 2025"
         }
       ],
       list: [
