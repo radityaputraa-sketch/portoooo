@@ -118,11 +118,15 @@ const DATA = {
           img: "assets/sertifikat/sertifikatctf.jpg",
           pdf: "assets/sertifikat/sertifikatctf.pdf",
           alt: "Sertifikat Peserta Lomba CTF iFEST 2025"
+        },
+        {
+          title: "IBM Data Science 101 Certificate",
+          meta "1 Februari 2025 | No. DS0101EN",
+          img: "assets/sertifikat/sertifikatilmudata.jpg",
+          pdf: "assets/sertifikat/sertifikatilmudata.pdf",
+          alt: "Sertifikat Pembelajaran Data Science 101"
         }
       ],
-      list: [
-        "Data Science Certificate (Cognitive Class)"
-      ]
     }
     ,{
       title: "Contact Me",
