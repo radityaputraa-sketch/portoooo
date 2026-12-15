@@ -121,7 +121,7 @@ const DATA = {
         },
         {
           title: "IBM Data Science 101 Certificate",
-          meta "1 Februari 2025 | No. DS0101EN",
+          meta: "1 Februari 2025 | No. DS0101EN",
           img: "assets/sertifikat/sertifikatilmudata.jpg",
           pdf: "assets/sertifikat/sertifikatilmudata.pdf",
           alt: "Sertifikat Pembelajaran Data Science 101"
