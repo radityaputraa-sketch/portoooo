@@ -69,7 +69,12 @@ const DATA = {
       items: [{
         title: "Field Coordinator, Engineering Moslem Fair",
         meta: "Izzati Fakultas Teknik Undip | September 2025",
-        points: ["Guiding competition participants to their respective event locations.", "ya"]
+        points: ["Guiding competition participants to their respective event locations."]
+      }]
+      items: [{
+        title: "Secretary, Digital Creative Class",
+        meta: "Computer Engineering External Independent Activity | April - May 2025",
+        points: ["Manage committee documentation (letters, rundowns, proposals) in a systematic and organized manner.", "Responsible for managing the administration and documentation following the Digital Creative Class (80 participants) in a structured and well-documented manner."]
       }]
     },
     {
