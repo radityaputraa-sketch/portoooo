@@ -54,7 +54,6 @@
     root.classList.add('cur-on');
   },{passive:true});
   document.addEventListener('mouseleave',()=>root.classList.remove('cur-on'));
-  document.addEventListener('mouseenter',()=>root.classList.add('cur-on'));
   addEventListener('mousedown',()=>root.classList.add('cur-down'));
   addEventListener('mouseup',()=>root.classList.remove('cur-down'));
   addEventListener('blur',()=>root.classList.remove('cur-on','cur-down'));
