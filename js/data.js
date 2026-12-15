@@ -23,7 +23,7 @@ const DATA = {
 
   sections: [
     {
-      ref: "U1", title: "Proyek teknis", layout: "wide",
+      ref: "U1", title: "Technical Project", layout: "wide",
       items: [
         {
           title: "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software Engineer)",
