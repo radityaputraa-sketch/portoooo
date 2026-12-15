@@ -167,3 +167,20 @@ html.cur-down .cur-cross{scale:.65}
 .photo::before{left:-10px;top:-10px;border-right:0;border-bottom:0}
 .photo::after{right:-10px;bottom:-10px;border-left:0;border-top:0}
 @media(max-width:860px){.photo{max-width:380px}}
+/* grafik kontribusi GitHub */
+.gh-sum{margin-bottom:1rem;font-size:.9rem;color:var(--silk-dim)}
+.gh-sum strong{color:var(--copper);font:800 1.7rem/1 var(--head);margin-right:.2rem}
+.gh a{color:var(--copper)}
+.gh-scroll{overflow-x:auto;padding:.2rem 0 .6rem}
+.gh-svg{display:block;width:100%;min-width:680px;height:auto}
+.gh-svg text{fill:var(--silk-dim);font:10px var(--mono)}
+.gh-svg rect{stroke:#1d4a37;stroke-width:1}
+.gh-svg rect:hover{stroke:var(--silk);stroke-width:1.6}
+.gh-svg .l0,.sw.l0{fill:#0f3a2b;background:#0f3a2b}
+.gh-svg .l1,.sw.l1{fill:#1f7a55;background:#1f7a55}
+.gh-svg .l2,.sw.l2{fill:#3fbf88;background:#3fbf88}
+.gh-svg .l3,.sw.l3{fill:#7dffb2;background:#7dffb2}
+.gh-svg .l4,.sw.l4{fill:#d9a441;background:#d9a441}
+.gh-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.8rem}
+.gh-legend{display:flex;align-items:center;gap:.3rem;color:var(--silk-dim)}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px;border:1px solid #1d4a37}
