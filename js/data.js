@@ -69,7 +69,7 @@ const DATA = {
       items: [{
         title: "Field Coordinator, Engineering Moslem Fair",
         meta: "Izzati Fakultas Teknik Undip | September 2025",
-        points: ["Guiding competition participants to their respective event locations."]
+        points: ["Guiding competition participants to their respective event locations.", "ya"]
       }]
     },
     {
