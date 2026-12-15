@@ -61,7 +61,7 @@ const DATA = {
         title: "Universitas Diponegoro",
         meta: "2024 - Current",
         showGpa: true,   
-        points: ["Teknik Komputer (Semester 6)"]
+        points: ["Computer Engineering (6th Semester)"]
       }]
     },
     {
