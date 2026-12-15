@@ -128,7 +128,7 @@ const DATA = {
         },
         {
           title: "Web Development Internship Certificate",
-          meta: "20 Juli - 20 Agustus 2026 | No. 134/SERT/SMT/VIII/2026",
+          meta: "Semarang, 20 Juli - 20 Agustus 2026 | No. 134/SERT/SMT/VIII/2026",
           img: "assets/sertifikat/sertifikatkp.jpg",
           pdf: "assets/sertifikat/sertifikatkp.pdf",
           alt: "Sertifikat Magang Pengembangan Web"
