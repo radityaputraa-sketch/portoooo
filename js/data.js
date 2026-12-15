@@ -1,6 +1,6 @@
 const DATA = {
   name: "Thufail Bima Putra Raditya",
-  tagline: "Teknik Komputer, Universitas Diponegoro | IoT & Hardware Engineering",
+  tagline: "Computer Engineering, Diponegoro University | IoT & Hardware Engineering",
 
   gpa: 3.60,
 
@@ -26,12 +26,12 @@ const DATA = {
       ref: "U1", title: "Proyek teknis", layout: "wide",
       items: [
         {
-          title: "Smart Small-Scale Rotating Machinery Diagnostic Device (Proyek Karsa Cipta lolos PIMNAS)",
+          title: "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software Engineer)",
           meta: "C, C++, Autodesk Fusion 360, Arduino IDE, Edge Impulse | Januari - November 2026",
           tags: ["C", "C++", "Autodesk Fusion 360", "FFT", "Edge computing"],
           points: [
-            "Mengembangkan perangkat diagnostik dini kerusakan mesin rotasi berbasis multi-sensor (suara, arus, suhu) dengan FFT dan edge computing. Proyek PKM-KC yang didanai.",
-            "Mengimplementasikan akuisisi data dan pengolahan sinyal dari sensor getaran dan suara untuk analisis kondisi mesin secara real-time."
+            "Developing an early diagnostic tool for rotating machinery faults based on multi-sensor data (sound, current, temperature) using FFT and edge computing.",
+            "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis."
           ]
         },
         {
@@ -39,8 +39,8 @@ const DATA = {
           meta: "ESP8266, DHT11, Arduino IDE",
           tags: ["ESP8266", "DHT11", "MQTT", "Arduino IDE"],
           points: [
-            "Merancang sistem IoT untuk monitoring suhu dan kontrol perangkat berbasis ESP8266 dan sensor DHT11 dengan komunikasi real-time.",
-            "Mengimplementasikan MQTT (publish dan subscribe) untuk komunikasi dua arah antara perangkat dan klien (smartphone, web), termasuk pengiriman data sensor dan kontrol LED."
+            "Designing an IoT system for temperature monitoring and device control, based on the ESP8266 and DHT11 sensor, featuring real-time communication.",
+            "Implementing MQTT (publish and subscribe) for two-way communication between devices and clients (smartphones, web), including the transmission of sensor data and LED control."
           ]
         },
         {
@@ -48,51 +48,51 @@ const DATA = {
           meta: "Laravel, React.js, MySQL",
           tags: ["Laravel", "React.js", "MySQL"],
           points: [
-            "Membangun sistem migrasi konten otomatis dari Blogger ke aplikasi web custom, menangani 500+ artikel, halaman, dan komentar ke database relasional.",
-            "Mengimplementasikan arsitektur full-stack dengan autentikasi admin, CRUD, dan pelestarian URL lama untuk kontinuitas SEO.",
-            "Melakukan debugging, pengujian fungsional, dan deployment ke production."
+            "Built an automated content migration system from Blogger to a custom web application, handling 500+ articles, pages, and comments into a relational database.",
+            "Implementing a full-stack architecture with admin authentication, CRUD functionality, and the preservation of legacy URLs to ensure SEO continuity.",
+            "Performing debugging, functional testing, and deployment to production."
           ]
         }
       ]
     },
     {
-      ref: "J1", title: "Pendidikan",
+      ref: "J1", title: "Education",
       items: [{
         title: "Universitas Diponegoro",
-        meta: "2024 - sekarang",
+        meta: "2024 - Current",
         showGpa: true,   
         points: ["Teknik Komputer (Semester 6)"]
       }]
     },
     {
-      ref: "J2", title: "Organisasi dan perlombaan",
+      ref: "J2", title: "Experience",
       items: [{
-        title: "Koordinator Lapangan, Engineering Moslem Fair",
+        title: "Field Coordinator, Engineering Moslem Fair",
         meta: "Izzati Fakultas Teknik Undip | September 2025",
-        points: ["Memandu peserta lomba menuju lokasi perlombaan sesuai bidang masing-masing."]
+        points: ["Guiding competition participants to their respective event locations."]
       }]
     },
     {
-      ref: "U2", title: "Keahlian",
+      ref: "U2", title: "Skill",
       groups: [
-        { name: "Bahasa pemrograman", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
-        { name: "Perangkat", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
-        { name: "Soft skill", list: ["Analytical thinking", "Problem solving", "Team coordination"] },
-        { name: "Bahasa", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] }
+        { name: "Programming Language", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
+        { name: "Language", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] },
+        { name: "Software", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
+        { name: "Soft Skill", list: ["Analytical thinking", "Problem solving", "Team coordination"] },
       ]
     },
     {
-      ref: "J3", title: "Sertifikat dan capaian",
+      ref: "J3", title: "Certificate and Achievement",
       certs: [
         {
-          title: "Peraih Pendanaan PKM-KC 2026",
+          title: "Awardee of PKM-KC Funding 2026",
           meta: "Kemdiktisaintek | No. 4227/DST/B2/AL.01.03/2026 | 11 November 2026",
           img: "assets/sertifikat/pkm-kc-pendanaan-2026.jpg",
           pdf: "assets/sertifikat/pkm-kc-pendanaan-2026.pdf",
           alt: "Sertifikat peraih pendanaan PKM-KC 2026 untuk Perangkat Diagnostik Cerdas Multi-Sensor"
         },
         {
-          title: "Finalis PIMNAS ke-39 (Kelas PKM-KC3)",
+          title: "PIMNAS 39 Finalist (PKM-KC3 Class)",
           meta: "Universitas Diponegoro, 2 - 7 November 2026 | No. 4228/DST/B2/AL.01.03/2026",
           img: "assets/sertifikat/pimnas-39-2026.jpg",
           pdf: "assets/sertifikat/pimnas-39-2026.pdf",
@@ -106,7 +106,7 @@ const DATA = {
       ]
     }
     ,{
-      ref: "P1", title: "Kontak",
+      ref: "P1", title: "Contact Me",
       contacts: [
         { label: "Telepon / WhatsApp", value: "0853-2902-6710", href: "https://wa.me/6285329026710" },
         { label: "Email", value: "radityathufail@gmail.com", href: "mailto:radityathufail@gmail.com" },
