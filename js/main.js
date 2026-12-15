@@ -26,7 +26,8 @@
   $('#summary').textContent=D.summary.replace(/\{ipk\}/g,gpa!==null?fmt(gpa):'-');
   $('#foot').textContent='© '+new Date().getFullYear()+' '+D.name+' | '+D.location;
   D.links.forEach(l=>{
-    const a=el('a',null,l.label);a.href=l.href;
+        const a=el('a',null,l.label);a.href=l.href;
+    const ic=icon(l.label.toLowerCase());if(ic)a.prepend(ic);
     if(/^https?:/.test(l.href)){a.target='_blank';a.rel='noopener noreferrer';}
     $('#links').appendChild(a);
   });
@@ -75,7 +76,10 @@
     if(s.contacts){
       const dl=el('dl','contacts');
       s.contacts.forEach(k=>{
-        dl.append(el('dt',null,k.label));
+                const dt=el('dt'),ic=icon(k.icon);
+        if(ic)dt.append(ic);
+        dt.append(el('span',null,k.label));
+        dl.append(dt);
         const dd=el('dd'),a=el('a',null,k.value);a.href=k.href;
         if(/^https?:/.test(k.href)){a.target='_blank';a.rel='noopener noreferrer';}
         dd.append(a);dl.append(dd);
