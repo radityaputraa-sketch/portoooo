@@ -2,7 +2,7 @@ const DATA = {
   name: "Thufail Bima Putra Raditya",
   tagline: "Computer Engineering, Diponegoro University | IoT & Hardware Engineering",
 
-  gpa: 3.60,
+  gpa: 3.10,
 
   summary:
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) and web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
