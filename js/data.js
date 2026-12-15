@@ -28,7 +28,7 @@ const DATA = {
         {
           title: "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software Engineer)",
           meta: "January - November 2026",
-          tags: ["VSCode", "C", "C++", "Autodesk Fusion 360", "Arduino IDE", "Edge Impulse"],
+          tags: ["ESP32-S3", "VSCode", "C", "C++", "Autodesk Fusion 360", "Arduino IDE", "Edge Impulse"],
           points: [
             "Developing an early diagnostic tool for rotating machinery faults based on multi-sensor data (sound, current, temperature) using FFT and edge computing.",
             "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis."
