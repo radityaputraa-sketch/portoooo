@@ -27,7 +27,7 @@ const DATA = {
       items: [
         {
           title: "Smart Small-Scale Rotating Machinery Diagnostic Device (Proyek Karsa Cipta lolos PIMNAS)",
-          meta: "C, C++, Autodesk Fusion 360, Arduino IDE, Edge Impulse | 2024 - sekarang",
+          meta: "C, C++, Autodesk Fusion 360, Arduino IDE, Edge Impulse | Januari - November 2026",
           tags: ["C", "C++", "Autodesk Fusion 360", "FFT", "Edge computing"],
           points: [
             "Mengembangkan perangkat diagnostik dini kerusakan mesin rotasi berbasis multi-sensor (suara, arus, suhu) dengan FFT dan edge computing. Proyek PKM-KC yang didanai.",
