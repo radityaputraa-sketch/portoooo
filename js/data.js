@@ -111,10 +111,16 @@ const DATA = {
           img: "assets/sertifikat/sertif-sic-batch7-2025.jpg",
           pdf: "assets/sertifikat/sertif-sic-batch7-2025.pdf",
           alt: "Sertifikat Peserta Samsung Innovation Campus Batch 7"
+        },
+        {
+          title: "iFEST Atma Jaya University CTF Certificate",
+          meta: "Yogyakarta, 24 Mei 2025 | No. 607.78/SF-FTI/2025",
+          img: "assets/sertifikat/sertifikatctf.jpg",
+          pdf: "assets/sertifikat/sertifikatctf.pdf",
+          alt" "Sertifikat Peserta Lomba CTF iFEST 2025"
         }
       ],
       list: [
-        "iFEST Capture The Flag",
         "Data Science Certificate (Cognitive Class)"
       ]
     }
