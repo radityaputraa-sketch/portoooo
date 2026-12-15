@@ -84,8 +84,8 @@ const DATA = {
       groups: [
         { name: "Programming Language", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
         { name: "Language", list: ["Bahasa Indonesia (native)", "English (intermediate)", "Nederlands (beginner)"] },
-        { name: "Software", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
-        { name: "Soft Skill", list: ["Analytical thinking", "Problem solving", "Team coordination", "Proposal Writing"] },
+        { name: "Software", list: ["Arduino IDE", "Autodesk Fusion 360", "Wireshark", "VSCode", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Excel"] },
+        { name: "Soft Skill", list: ["Analytical Thinking", "Public Speaking", "Problem Solving", "Team Coordination", "Proposal Writing"] },
       ]
     },
     {
