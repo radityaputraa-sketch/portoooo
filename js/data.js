@@ -58,7 +58,7 @@ const DATA = {
     {
       title: "Education",
       items: [{
-        title: "Universitas Diponegoro",
+        title: "Diponegoro University",
         meta: "2024 - Current",
         showGpa: true,   
         points: ["Computer Engineering (6th Semester)"]
@@ -83,7 +83,7 @@ const DATA = {
       title: "Skill",
       groups: [
         { name: "Programming Language", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
-        { name: "Language", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] },
+        { name: "Language", list: ["Bahasa Indonesia (native)", "English (intermediate)", "Nederlands (beginner)"] },
         { name: "Software", list: ["Arduino IDE", "Autodesk Fusion 360", "VS Code", "CodeBlocks", "Sublime Text 3", "Figma", "Canva", "Adobe Photoshop", "Microsoft Office"] },
         { name: "Soft Skill", list: ["Analytical thinking", "Problem solving", "Team coordination", "Proposal Writing"] },
       ]
