@@ -81,9 +81,11 @@
     scroll.textContent='';foot.textContent='';
   }
 
-  const ctl=('AbortController' in window)?new AbortController():null;
-  const timer=ctl?setTimeout(()=>ctl.abort(),10000):0;
-  fetch('https://github-contributions-api.jogruber.de/v4/'+encodeURIComponent(user)+'?y=last',ctl?{signal:ctl.signal}:undefined)
-    .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
-    .then(render).catch(fail).finally(()=>clearTimeout(timer));
+  const LOCAL='data/github-contributions.json';
+  const API='https://github-contributions-api.jogruber.de/v4/'+encodeURIComponent(user)+'?y=last';
+  const getJSON=(url,opt)=>fetch(url,opt).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});
+  getJSON(LOCAL,{cache:'no-cache'})
+    .then(d=>{if(!d||!Array.isArray(d.contributions)||!d.contributions.length)throw new Error('empty');return d;})
+    .catch(()=>getJSON(API))
+    .then(render).catch(fail);
 })();
