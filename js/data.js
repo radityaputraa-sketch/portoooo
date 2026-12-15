@@ -23,7 +23,7 @@ const DATA = {
 
   sections: [
     {
-      ref: "U1", title: "Technical Project", layout: "wide",
+      title: "Technical Project", layout: "wide",
       items: [
         {
           title: "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software Engineer)",
@@ -56,7 +56,7 @@ const DATA = {
       ]
     },
     {
-      ref: "J1", title: "Education",
+      title: "Education",
       items: [{
         title: "Universitas Diponegoro",
         meta: "2024 - Current",
@@ -65,7 +65,7 @@ const DATA = {
       }]
     },
     {
-      ref: "J2", title: "Experience",
+      title: "Experience",
       items: [{
         title: "Field Coordinator, Engineering Moslem Fair",
         meta: "Izzati Fakultas Teknik Undip | September 2025",
@@ -73,7 +73,7 @@ const DATA = {
       }]
     },
     {
-      ref: "U2", title: "Skill",
+      title: "Skill",
       groups: [
         { name: "Programming Language", list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
         { name: "Language", list: ["Indonesia (native)", "Inggris (intermediate)", "Belanda (beginner)"] },
@@ -82,7 +82,7 @@ const DATA = {
       ]
     },
     {
-      ref: "J3", title: "Certificate and Achievement",
+      title: "Certificate and Achievement",
       certs: [
         {
           title: "Awardee of PKM-KC Funding 2026",
@@ -106,7 +106,7 @@ const DATA = {
       ]
     }
     ,{
-      ref: "P1", title: "Contact Me",
+      title: "Contact Me",
       contacts: [
         { label: "Telepon / WhatsApp", value: "0853-2902-6710", href: "https://wa.me/6285329026710" },
         { label: "Email", value: "radityathufail@gmail.com", href: "mailto:radityathufail@gmail.com" },
