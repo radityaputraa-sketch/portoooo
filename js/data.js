@@ -108,8 +108,8 @@ const DATA = {
         {
           title: "Samsung Innovation Campus Batch 7 Certificate",
           meta: "Jakarta, 21 Oktober 2025 | No. 1052/SEIN-CC-SIC7/CP/Mahasiswa/2025-2026",
-          img: "sertif-sic-batch7-2025.jpg",
-          pdf: "sertif-sic-batch7-2025.pdf",
+          img: "assets/sertifikat/sertif-sic-batch7-2025.jpg",
+          pdf: "assets/sertifikat/sertif-sic-batch7-2025.pdf",
           alt: "Sertifikat Peserta Samsung Innovation Campus Batch 7"
         }
       ],
