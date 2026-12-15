@@ -103,7 +103,8 @@
     secs.append(c);
   });
 
-  const cv=$('#scope'),ctx=cv.getContext('2d');
+  const cv=$('#scope');if(!cv)return;   
+  const ctx=cv.getContext('2d');
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   let ch=0,t=0;
   const tabs=$('#channels');
