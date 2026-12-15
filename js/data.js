@@ -107,12 +107,12 @@ const DATA = {
     }
     ,{
       title: "Contact Me",
-      contacts: [
-        { label: "Telepon / WhatsApp", value: "0853-2902-6710", href: "https://wa.me/6285329026710" },
-        { label: "Email", value: "radityathufail@gmail.com", href: "mailto:radityathufail@gmail.com" },
-        { label: "Instagram", value: "@thufailbima", href: "https://instagram.com/thufailbima" },
-        { label: "LinkedIn", value: "thufail-bima-putra-raditya", href: "https://www.linkedin.com/in/thufail-bima-putra-raditya-5235b02a4" },
-        { label: "GitHub", value: "radityaputraa-sketch", href: "https://github.com/radityaputraa-sketch" }
+            contacts: [
+        { icon: "whatsapp", label: "Telepon / WhatsApp", value: "0853-2902-6710", href: "https://wa.me/6285329026710" },
+        { icon: "email", label: "Email", value: "radityathufail@gmail.com", href: "mailto:radityathufail@gmail.com" },
+        { icon: "instagram", label: "Instagram", value: "@thufailbima", href: "https://instagram.com/thufailbima" },
+        { icon: "linkedin", label: "LinkedIn", value: "thufail-bima-putra-raditya", href: "https://www.linkedin.com/in/thufail-bima-putra-raditya-5235b02a4" },
+        { icon: "github", label: "GitHub", value: "radityaputraa-sketch", href: "https://github.com/radityaputraa-sketch" }
       ]
     }
   ]
