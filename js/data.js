@@ -32,7 +32,8 @@ const DATA = {
           points: [
             "Developing an early diagnostic tool for rotating machinery faults based on multi-sensor data (sound, current, temperature) using FFT and edge computing.",
             "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis."
-          ]
+          ],
+          img: "assets/gambarvibris.jpg"
         },
         {
           title: "IoT-Based Temperature Monitoring and Smart Device Control System",
