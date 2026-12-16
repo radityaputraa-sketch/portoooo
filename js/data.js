@@ -2,7 +2,7 @@ const DATA = {
   name: "Thufail Bima Putra Raditya",
   tagline: "IoT, Hardware, and PKM Enthusiast",
 
-  gpa: 3.60,
+  gpa: 3.61,
 
   summary:
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.), web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.), and all about Program Kreativitas Mahasiswa (PKM) (Proposal Writing, Public Speaking, etc.)",
