@@ -32,7 +32,8 @@ const DATA = {
           tags: ["ESP32-S3", "VSCode", "C", "C++", "Autodesk Fusion 360", "Arduino IDE", "Edge Impulse"],
           points: [
             "Developing an early diagnostic tool for rotating machinery faults based on multi-sensor data (sound, current, temperature) using FFT and edge computing.",
-            "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis."
+            "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis.",
+            "Served as one of the two team presenters for PKP2 and PIMNAS, presenting the project results before reviewers and judges."
           ]
         },
         {
