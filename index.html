@@ -47,10 +47,10 @@ html.is-loading{overflow:hidden}
   var root=document.documentElement,ld=document.getElementById('loader');
   if(!ld)return;
   var bar=ld.querySelector('.ld-fill'),pct=ld.querySelector('.ld-pct');
-  var p=0,done=false,start=Date.now(),MIN=700,MAX=8000;   // MIN: tampil minimal (ms), MAX: batas paling lama (ms)
+  var p=0,done=false,start=Date.now(),MIN=700,MAX=8000;   
   root.classList.add('is-loading');
   function set(v){p=Math.max(p,Math.min(100,v));bar.style.width=p+'%';pct.textContent=('00'+Math.round(p)).slice(-3)+'%';}
-  var t=setInterval(function(){if(!done)set(p+(90-p)*0.06);},80);   // merambat, melambat mendekati 90%
+  var t=setInterval(function(){if(!done)set(p+(90-p)*0.06);},80);   
   function finish(){
     if(done)return;done=true;clearInterval(t);
     setTimeout(function(){
@@ -62,7 +62,6 @@ html.is-loading{overflow:hidden}
   setTimeout(finish,MAX);
 })();
 </script>
-<!-- ===== /LOADING SCREEN ===== -->
 <a class="skip" href="#main">Lewati ke konten</a>
 <header class="rail">
   <a class="brand" href="#main" aria-label="Beranda"><img src="assets/logo.svg" width="38" height="38" alt=""><span>Thufail Bima Putra Raditya</span></a>
@@ -89,6 +88,7 @@ html.is-loading{overflow:hidden}
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script src="js/github.js"></script>
+<script src="js/nav.js"></script>
 <script src="js/cursor.js"></script>
 </body>
 </html>
