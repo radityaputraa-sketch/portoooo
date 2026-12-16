@@ -48,6 +48,7 @@ const DATA = {
         {
           title: "Digdaya Book: Web-Based Content Migration & Management System",
           meta: "July - August 2026",
+          img: "assets/buktimagang.jpg",
           tags: ["Laravel", "React.js", "MySQL", "Tailwind CSS", "Vite", "JavaScript", "Tiptap"],
           points: [
             "Built an automated content migration system from Blogger to a custom web application, handling 500+ articles, pages, and comments into a relational database.",
