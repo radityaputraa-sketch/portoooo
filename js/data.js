@@ -1,6 +1,6 @@
 const DATA = {
   name: "Thufail Bima Putra Raditya",
-  tagline: "Computer Engineering, Diponegoro University | IoT & Hardware Engineering",
+  tagline: "IoT & Hardware Enthusiast",
 
   gpa: 3.60,
 
