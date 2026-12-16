@@ -96,7 +96,7 @@ const DATA = {
       title: "Certificate and Achievement",
       certs: [
         {
-          title: "Awardee of PKM-KC Funding 2026",
+          title: "PKM-KC 2026 Funds Awardee",
           meta: "Kemdiktisaintek | No. 4227/DST/B2/AL.01.03/2026 | 11 November 2026",
           img: "assets/sertifikat/pkm-kc-pendanaan-2026.jpg",
           pdf: "assets/sertifikat/pkm-kc-pendanaan-2026.pdf",
