@@ -39,6 +39,7 @@ const DATA = {
         {
           title: "IoT-Based Temperature Monitoring and Smart Device Control System",
           meta: "May 2026",
+          img: "assets/buktimqtt.png",
           tags: ["ESP8266", "DHT11", "MQTT", "Arduino IDE", "Wokwi"],
           points: [
             "Designing an IoT system for temperature monitoring and device control, based on the ESP8266 and DHT11 sensor, featuring real-time communication.",
