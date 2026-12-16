@@ -184,3 +184,7 @@ html.cur-down .cur-cross{scale:.65}
 .gh-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:.8rem}
 .gh-legend{display:flex;align-items:center;gap:.3rem;color:var(--silk-dim)}
 .sw{display:inline-block;width:11px;height:11px;border-radius:2px;border:1px solid #1d4a37}
+.shot{max-width:420px;margin-top:.9rem;border:2px solid var(--silk);background:#04140e;box-shadow:4px 4px 0 var(--mask-d)}
+.shot a{display:block}
+.shot img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
+.shot a:hover img{opacity:.92}
