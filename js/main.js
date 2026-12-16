@@ -49,7 +49,7 @@
         m.setAttribute('aria-valuemin','0');m.setAttribute('aria-valuemax',String(GPA_MAX));
         m.setAttribute('aria-valuenow',String(gpa));
         m.setAttribute('aria-valuetext','IPK '+fmt(gpa)+' dari '+fmt(GPA_MAX));
-        const num=el('div','gpa-num');num.append(el('strong',null,fmt(gpa)),el('span',null,'IPK / '+fmt(GPA_MAX)));
+        const num=el('div','gpa-num');num.append(el('strong',null,fmt(gpa)),el('span',null,'GPA / '+fmt(GPA_MAX)));
         const sc=el('div','gpa-scale'),tr=el('div','gpa-track'),fill=el('div','gpa-fill');
         tr.append(fill);
         for(let k=1;k<GPA_MAX;k++){const d=el('i');d.style.left=(k/GPA_MAX*100)+'%';tr.append(d);}
