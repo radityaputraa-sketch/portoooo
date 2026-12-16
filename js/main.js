@@ -67,6 +67,12 @@
       }
       if(it.points){const u=el('ul');it.points.forEach(p=>u.append(el('li',null,p)));e.append(u);}
       if(it.tags){const u=el('ul','pads');it.tags.forEach(t=>u.append(el('li',null,t)));e.append(u);}
+      if(it.img){
+        const f=el('figure','shot');
+        const a=el('a');a.href=it.img;a.target='_blank';a.rel='noopener noreferrer';
+        const im=el('img');im.src=it.img;im.alt=it.title;im.loading='lazy';
+        a.append(im);f.append(a);e.append(f);
+      }
       c.append(e);
     });
     (s.groups||[]).forEach(g=>{
