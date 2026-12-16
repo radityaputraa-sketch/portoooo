@@ -44,7 +44,8 @@
   addEventListener('mousemove',e=>{
     mx=e.clientX;my=e.clientY;
     cross.style.transform='translate('+mx+'px,'+my+'px)';
-    read.style.transform='translate('+(mx+20)+'px,'+(my+18)+'px)';
+    const rx=(mx+20+read.offsetWidth>innerWidth-6)?(mx-20-read.offsetWidth):(mx+20);   
+    read.style.transform='translate('+rx+'px,'+(my+18)+'px)';
     const el=e.target.closest&&e.target.closest(LOCKABLE);
     if(el!==locked){
       locked=el;
