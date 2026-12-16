@@ -6,7 +6,7 @@ const DATA = {
 
   summary:
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) and web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
-  location: "Purwodadi, Jawa Tengah",
+  location: "Purwodadi, Central Java",
   links: [
     { label: "Email", href: "mailto:radityathufail@gmail.com" },
     { label: "GitHub", href: "https://github.com/radityaputraa-sketch" },
