@@ -188,3 +188,21 @@ html.cur-down .cur-cross{scale:.65}
 .shot a{display:block}
 .shot img{display:block;width:100%;height:auto;max-height:340px;object-fit:contain}
 .shot a:hover img{opacity:.92}
+#nav{overflow:visible;gap:.25rem}
+#nav a.nv{position:relative;display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;
+  background:transparent;color:var(--silk-dim);transition:background .2s,color .2s}
+#nav a.nv svg{width:22px;height:22px;fill:currentColor}
+#nav a.nv:hover,#nav a.nv:focus-visible{background:rgba(238,242,230,.12);color:var(--silk)}
+#nav a.nv.active{background:rgba(217,164,65,.2);color:var(--copper)}
+#nav a.nv:focus-visible{outline:2px solid var(--sig);outline-offset:2px}
+@media(hover:hover){
+  #nav a.nv::after{content:attr(data-tip);position:absolute;top:calc(100% + 12px);left:50%;transform:translate(-50%,-4px);
+    padding:.45rem .85rem;border-radius:10px;background:#04140e;border:1px solid var(--copper);color:var(--silk);
+    font:600 .8rem/1 var(--mono);white-space:nowrap;box-shadow:0 8px 24px rgba(0,0,0,.45);
+    opacity:0;visibility:hidden;pointer-events:none;transition:opacity .15s,transform .15s}
+  #nav a.nv:hover::after,#nav a.nv:focus-visible::after{opacity:1;visibility:visible;transform:translate(-50%,0)}
+  #nav a.nv:last-child::after{left:auto;right:0;transform:translate(0,-4px)}
+  #nav a.nv:last-child:hover::after,#nav a.nv:last-child:focus-visible::after{transform:translate(0,0)}
+}
+@media(max-width:480px){#nav{gap:.05rem}#nav a.nv{width:38px;height:38px}#nav a.nv svg{width:20px;height:20px}}
+@media(prefers-reduced-motion:reduce){#nav a.nv,#nav a.nv::after{transition:none}}
