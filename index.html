@@ -46,6 +46,7 @@ html.is-loading{overflow:hidden}
 (function(){
   var root=document.documentElement,ld=document.getElementById('loader');
   if(!ld)return;
+  try{if(sessionStorage.getItem('langSwitch')){ld.remove();return;}}catch(e){}  
   var bar=ld.querySelector('.ld-fill'),pct=ld.querySelector('.ld-pct');
   var p=0,done=false,start=Date.now(),MIN=700,MAX=8000;   
   root.classList.add('is-loading');
@@ -85,6 +86,7 @@ html.is-loading{overflow:hidden}
 </main>
 
 <footer class="rail foot"><span id="foot"></span></footer>
+<script src="js/i18n.js"></script>
 <script src="js/data.js"></script>
 <script src="js/main.js"></script>
 <script src="js/github.js"></script>
