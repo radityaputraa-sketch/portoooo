@@ -1,4 +1,4 @@
-# Portofolio Thufail Bima Putra Raditya
+# Portofolio Putra
 
 Situs statis (HTML/CSS/JS), tanpa build step.
 
