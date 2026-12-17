@@ -7,7 +7,7 @@ const DATA = {
     "IoT & Hardware Engineering"
   ),
 
-  gpa: 3.60,
+  gpa: 3.61,
 
   summary: L(
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.), web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.), and anything about Program Kreativitas Mahasiswa (Proposal Writing, Public Speaking, etc.)",
@@ -61,7 +61,8 @@ const DATA = {
               "Implementing MQTT (publish and subscribe) for two-way communication between devices and clients (smartphones, web), including the transmission of sensor data and LED control.",
               "Mengimplementasikan MQTT (publish dan subscribe) untuk komunikasi dua arah antara perangkat dan klien (smartphone, web), termasuk pengiriman data sensor dan kontrol LED."
             )
-          ]
+          ],
+          img: "assets/buktimqtt.png"
         },
         {
           title: L(
@@ -83,7 +84,8 @@ const DATA = {
               "Performing debugging, functional testing, and deployment to production.",
               "Melakukan debugging, pengujian fungsional, dan deployment ke production."
             )
-          ]
+          ],
+          img: "assets/buktimagang.jpg"
         }
       ]
     },
