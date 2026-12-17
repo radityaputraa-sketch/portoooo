@@ -1,7 +1,12 @@
 (function(){
   'use strict';
-  var FILE='assets/cvatsputra.pdf';        
-  var NAME='cvatsputra.pdf';               
+  var T=I18N.t,lang=I18N.lang;
+  var FILES={
+    en:'assets/CV_Thufail_Bima_Putra_Raditya.pdf',     
+    id:'assets/CV_Thufail_Bima_Putra_Raditya.pdf'
+  };
+  var FILE=FILES[lang]||FILES.en;
+  var NAME=FILE.split('/').pop();                       
 
   var links=document.getElementById('links');
   if(!links)return;
@@ -19,19 +24,19 @@
 
   var box=el('div','cv-actions');
   var dl=el('a','cv-btn solid');dl.href=FILE;dl.setAttribute('download',NAME);
-  dl.append(icon('dl'),document.createTextNode('Download CV'));
+  dl.append(icon('dl'),document.createTextNode(T('cvDownload')));
   var pv=el('button','cv-btn');pv.type='button';
-  pv.append(icon('eye'),document.createTextNode('Preview CV'));
+  pv.append(icon('eye'),document.createTextNode(T('cvPreview')));
   box.append(dl,pv);
   links.insertAdjacentElement('afterend',box);
 
-  var dlg=el('dialog','cv-dialog');dlg.setAttribute('aria-label','CV preview');
+  var dlg=el('dialog','cv-dialog');dlg.setAttribute('aria-label',T('cvDialog'));
   var wrap=el('div','cv-box'),bar=el('div','cv-bar');
   bar.append(el('strong',null,'CV | Thufail Bima Putra Raditya'));
   var acts=el('span','cv-bar-actions');
-  var nt=el('a',null,'Open in new tab');nt.href=FILE;nt.target='_blank';nt.rel='noopener noreferrer';
-  var d2=el('a',null,'Download');d2.href=FILE;d2.setAttribute('download',NAME);
-  var x=el('button','cv-x','\u00d7');x.type='button';x.setAttribute('aria-label','Close preview');
+  var nt=el('a',null,T('cvNewTab'));nt.href=FILE;nt.target='_blank';nt.rel='noopener noreferrer';
+  var d2=el('a',null,T('cvSave'));d2.href=FILE;d2.setAttribute('download',NAME);
+  var x=el('button','cv-x','\u00d7');x.type='button';x.setAttribute('aria-label',T('cvClose'));
   acts.append(nt,d2,x);bar.append(acts);
   var frame=el('div','cv-frame');
   wrap.append(bar,frame);dlg.append(wrap);document.body.append(dlg);
@@ -42,8 +47,8 @@
     var o=document.createElement('object');
     o.data=FILE+'#view=FitH&navpanes=0';o.type='application/pdf';
     o.setAttribute('aria-label','CV Thufail Bima Putra Raditya');
-    var p=el('p','cv-fallback','Your browser cannot preview PDFs here. ');
-    var a=el('a',null,'Open the CV in a new tab');a.href=FILE;a.target='_blank';a.rel='noopener noreferrer';
+    var p=el('p','cv-fallback',T('cvNoPdf'));
+    var a=el('a',null,T('cvOpenLink'));a.href=FILE;a.target='_blank';a.rel='noopener noreferrer';
     p.append(a);o.append(p);frame.append(o);
   }
   function open(){
