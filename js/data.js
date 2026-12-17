@@ -3,15 +3,15 @@ const L = (en, id) => ({ en: en, id: id });
 const DATA = {
   name: "Thufail Bima Putra Raditya",
   tagline: L(
-    "Computer Engineering, Diponegoro University | IoT & Hardware Engineering",
-    "Teknik Komputer, Universitas Diponegoro | IoT & Hardware Engineering"
+    "IoT & Hardware Engineering",
+    "IoT & Hardware Engineering"
   ),
 
   gpa: 3.60,
 
   summary: L(
-    "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.) and web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.)",
-    "Mahasiswa S1 Teknik Komputer Universitas Diponegoro dengan minat pada pengembangan hardware (C, C++, Arduino IDE, dll.) dan pengembangan web (PHP, JavaScript, Tailwind CSS, MySQL, dll.)"
+    "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.), web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.), and anything about Program Kreativitas Mahasiswa (Proposal Writing, Public Speaking, etc.)",
+    "Mahasiswa S1 Teknik Komputer Universitas Diponegoro dengan minat pada pengembangan perangkat keras (C, C++, Arduino IDE, dll.), pengembangan web (PHP, JavaScript, Tailwind CSS, MySQL, dll.), serta segala hal yang berkaitan dengan Program Kreativitas Mahasiswa (Penulisan Proposal, Public Speaking, dll.)"
   ),
   location: "Purwodadi, Jawa Tengah",
   links: [
