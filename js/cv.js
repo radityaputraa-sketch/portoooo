@@ -2,8 +2,8 @@
   'use strict';
   var T=I18N.t,lang=I18N.lang;
   var FILES={
-    en:'assets/CV_Thufail_Bima_Putra_Raditya.pdf',     
-    id:'assets/CV_Thufail_Bima_Putra_Raditya.pdf'
+    en:'assets/cvatsputra.pdf',     
+    id:'assets/cvatsputra.pdf'
   };
   var FILE=FILES[lang]||FILES.en;
   var NAME=FILE.split('/').pop();                       
