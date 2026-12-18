@@ -8,7 +8,7 @@ const DATA = {
   ),
 
   gpa: 3.61,
-  credits: { done: 92, total: 144 },
+  credits: { done: 92, total: 146 },
 
   summary: L(
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.), web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.), and anything about Program Kreativitas Mahasiswa (Proposal Writing, Public Speaking, etc.)",
