@@ -42,6 +42,10 @@ const DATA = {
             L(
               "Implementing data acquisition and signal processing from vibration and sound sensors for real-time machine condition analysis.",
               "Mengimplementasikan akuisisi data dan pengolahan sinyal dari sensor getaran dan suara untuk analisis kondisi mesin secara real-time."
+            ),
+            L(
+              "Serving as one of the two presenters of the team who showcased the project to judges and reviewers during PKP2 and PIMNAS.",
+              "Berperan sebagai salah satu dari dua presenter tim yang mempresentasikan hasil karya kepada juri dan reviewer saat PKP2 dan PIMNAS"
             )
           ],
           img: "assets/gambarvibris.jpg"
