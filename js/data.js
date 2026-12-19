@@ -140,7 +140,7 @@ const DATA = {
         {
           name: L("Language", "Bahasa"),
           list: [
-            "Bahasa Indonesia (native)",
+            L("Indonesian (native)", "Bahasa Indonesia (penutur asli)"),
             L("English (intermediate)", "Bahasa Inggris (menengah)"),
             L("Nederlands (beginner)", "Bahasa Belanda (pemula)")
           ]
@@ -162,7 +162,7 @@ const DATA = {
       title: L("Certificate and Achievement", "Sertifikat dan Pencapaian"),
       certs: [
         {
-          title: L("Awardee of PKM-KC Funding 2026", "Peraih Pendanaan PKM-KC 2026"),
+          title: L("PKM-KC 2026 Funds Awardee", "Peraih Pendanaan PKM-KC 2026"),
           meta: "Kemdiktisaintek | No. 4227/DST/B2/AL.01.03/2026 | 11 November 2026",
           img: "assets/sertifikat/pkm-kc-pendanaan-2026.jpg",
           pdf: "assets/sertifikat/pkm-kc-pendanaan-2026.pdf",
