@@ -29,8 +29,8 @@ const DATA = {
       items: [
         {
           title: L(
-            "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software Engineer)",
-            "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Proposal Didanai dan Lolos PIMNAS 39 (Software Engineer)"
+            "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Funded Proposal and Qualified for PIMNAS 39 (Software and Firmware Engineer)",
+            "Program Kreativitas Mahasiswa Karsa Cipta 2026 - Proposal Didanai dan Lolos PIMNAS 39 (Software dan Firmware Engineer)"
           ),
           meta: L("January - November 2026", "Januari - November 2026"),
           tags: ["ESP32-S3", "VSCode", "C", "C++", "Autodesk Fusion 360", "Arduino IDE", "Edge Impulse"],
