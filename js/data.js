@@ -136,7 +136,7 @@ const DATA = {
     {
       title: L("Skill", "Keahlian"),
       groups: [
-        { name: L("Programming Language", "Bahasa Pemrograman"), list: ["C", "C++", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
+        { name: L("Programming Language", "Bahasa Pemrograman"), list: ["C", "C++", "Rust", "Python", "PHP", "HTML", "CSS", "JavaScript"] },
         {
           name: L("Language", "Bahasa"),
           list: [
