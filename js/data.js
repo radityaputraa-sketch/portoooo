@@ -103,7 +103,7 @@ const DATA = {
         points: [L("Computer Engineering (6th Semester)", "Teknik Komputer (Semester 6)")]
       },
              {
-        title: L("Al-Abidin Bilingual Boarding High School Surakarta", "SMA ABBS Surakarta"),
+        title: L("Al-Abidin Bilingual Boarding High School Surakarta (Mathematics and Natural Sciences)", "SMA ABBS Surakarta (Matematika dan IPA)"),
         meta: L("2021 - 2024", "2021 - 2024"),
         points: [L("Being one of the eligible students entitled to participate in the academic transcript selection (expert in mathematics, physics, and computer science)", "Menjadi salah satu siswa eligible yang berhak mengikuti SNBP (ahli dalam ranah matematika, fisika, dan informatika)")]
       }]
