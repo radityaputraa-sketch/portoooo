@@ -7,8 +7,8 @@ const DATA = {
     "IoT & Hardware Engineering"
   ),
 
-  gpa: 3.55,
-  credits: { done: 94, total: 146 },
+  gpa: 3.50,
+  credits: { done: 96, total: 146 },
 
   summary: L(
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.), web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.), and anything about Program Kreativitas Mahasiswa (Proposal Writing, Public Speaking, etc.)",
