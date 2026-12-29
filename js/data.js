@@ -7,8 +7,8 @@ const DATA = {
     "IoT & Hardware Engineering"
   ),
 
-  gpa: 3.55,
-  credits: { done: 104, total: 146 },
+  gpa: 3.56,
+  credits: { done: 108, total: 146 },
 
   summary: L(
     "An undergraduate Computer Engineering student at Diponegoro University with an interest in hardware development (C, C++, Arduino IDE, etc.), web development (PHP, JavaScript, Tailwind CSS, MySQL, etc.), and anything about Program Kreativitas Mahasiswa (Proposal Writing, Public Speaking, etc.)",
@@ -166,6 +166,16 @@ const DATA = {
     {
       title: L("Certificate and Achievement", "Sertifikat dan Pencapaian"),
       certs: [
+        {
+          title: L("2024 Campus life Orientation Certificate", "Sertifikat Pendikar 2024"),
+          meta: "Universitas Diponegoro | No. 72/UN7.A/HK/VIII/2024 | 19 Agustus 2024",
+          img: "assets/sertifikat/sertifpendikar.jpg",
+          pdf: "assets/sertifikat/sertifpendikar.pdf",
+          alt: L(
+            "Campus Life Orientation Certificate",
+            "Sertifikat Pendikar"
+          )
+        },
         {
           title: L("PKM-KC 2026 Funds Awardee", "Peraih Pendanaan PKM-KC 2026"),
           meta: "Kemdiktisaintek | No. 4227/DST/B2/AL.01.03/2026 | 11 November 2026",
