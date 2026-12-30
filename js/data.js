@@ -7,7 +7,7 @@ const DATA = {
     "IoT & Hardware Engineering"
   ),
 
-  gpa: 3.57,
+  gpa: 3.56,
   credits: { done: 109, total: 146 },
 
   summary: L(
