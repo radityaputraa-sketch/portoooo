@@ -48,7 +48,10 @@ const DATA = {
               "Berperan sebagai salah satu dari dua presenter tim yang mempresentasikan hasil karya kepada juri dan reviewer saat PKP2 dan PIMNAS"
             )
           ],
-          img: "assets/gambarvibris.jpg"
+                    imgs: [
+            { src: "assets/gambarvibris.jpg", caption: L("Prototype of the diagnostic device", "Prototipe perangkat diagnostik") },
+            { src: "assets/gambarproto.jpg", caption: L("Physical appearance of the prototype", "Tampilan fisik prototipe") }
+          ]
         },
         {
           title: L(
