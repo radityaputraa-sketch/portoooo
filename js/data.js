@@ -180,6 +180,16 @@ const DATA = {
           )
         },
         {
+          title: L("2024 Pre-Basic Level Student Management Skills Training Certificate", "Sertifikat LKMMPD 2024"),
+          meta: "Universitas Diponegoro | No. 051/SK/LKMMPD/PSDM/HIMASKOM/II/2025 | 3, 9, dan 10 November 2024",
+          img: "assets/sertifikat/sertiflkmmpd.jpg",
+          pdf: "assets/sertifikat/sertiflkmmpd.pdf",
+          alt: L(
+            "Pre-Basic Level Student Management Skills Training Certificate",
+            "Sertifikat LKMMPD"
+          )
+        },
+        {
           title: L("PKM-KC 2026 Funds Awardee", "Peraih Pendanaan PKM-KC 2026"),
           meta: "Kemdiktisaintek | No. 4227/DST/B2/AL.01.03/2026 | 11 November 2026",
           img: "assets/sertifikat/pkm-kc-pendanaan-2026.jpg",
